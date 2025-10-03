@@ -14,6 +14,9 @@ let package = Package(
         .target(
             name: "BoostStaticString",
             path: "Sources/BoostStaticString",
+            cxxSettings: [
+                .define("BOOST_STATIC_STRING_STANDALONE")
+            ]
         )
     ],
     cxxLanguageStandard: .cxx20
